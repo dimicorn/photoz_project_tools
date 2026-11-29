@@ -11,7 +11,7 @@
 set -u
 cd "$(dirname "$0")/.."
 
-MODEL="${MODEL:-qwen35}"
+MODEL="${MODEL:-qwen}"
 MAX_ROUNDS="${MAX_ROUNDS:-3}"
 BUS=bus
 LOG=scenario/journal.log
