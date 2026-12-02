@@ -1,13 +1,4 @@
 #!/usr/bin/env bash
-# Запуск сервера MCP «paper-numbers» интерпретатором из окружения учебного агента.
-# Лежит в bin/ агента и запускает src/paper_numbers_mcp.py.
-SELF="${BASH_SOURCE[0]}"
-while [ -L "$SELF" ]; do
-    TARGET="$(readlink "$SELF")"
-    [[ "$TARGET" = /* ]] || TARGET="$(dirname "$SELF")/$TARGET"
-    SELF="$TARGET"
-done
-REPO="$(cd "$(dirname "$SELF")/.." && pwd)"
-PY="$REPO/.venv/bin/python"
-[ -x "$PY" ] || PY="$(command -v python3 || command -v python)"
-exec "$PY" "$REPO/src/paper_numbers_mcp.py" "$@"
+set -eu
+TOOL_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+exec "${MCP_PYTHON:-python3}" "$TOOL_DIR/paper_numbers_mcp.py" "$@"

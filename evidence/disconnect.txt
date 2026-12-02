@@ -1,0 +1,6 @@
+$ tmux list-clients   # окно Terminal с tmux attach открыто
+/dev/ttys010: hw3 [120x30 xterm-256color] (attached,focused,UTF-8)
+# окно Terminal закрыто 2026-11-29 13:38:54
+$ tmux list-clients
+$ tmux ls
+hw3: 1 windows (created Sun Nov 29 13:38:31 2026)

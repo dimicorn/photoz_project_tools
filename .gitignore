@@ -1,2 +1,7 @@
 __pycache__/
 .DS_Store
+/bus/
+/scenario/journal.log
+/scenario/run_*.log
+/scenario/state
+/scenario/state.tmp
